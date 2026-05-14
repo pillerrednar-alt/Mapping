@@ -1,9 +1,6 @@
-.vscode/
 build/
 install/
 log/
-
-__pycache__/
 *.pyc
-
-.bash_history
+__pycache__/
+.vscode/
